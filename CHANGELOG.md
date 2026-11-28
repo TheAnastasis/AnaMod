@@ -1,3 +1,16 @@
+# v1.2.1
+-   Online
+    -   Added a new modifier that allows you to enable NTT when playing Online ([#9](https://github.com/TheAnastasis/AnaMod/issues/9)).
+        -   NOTE: This looks incredibly jank when you see other players NTT. TL;DR: There is currently no method for me to have NTT inputs appear for other players... so they will just kinda float for a second until they land lol
+        -   NOTE 2: I have absolutely no clue if there is ramifications of enabling this. A pop-up will appear to warn you prior to enabling it. But, if it doesn't work, then just report it and I can try to look into it.
+        -   NOTE 3: Due to how setttings are synchronized between players, it will take up to 3 seconds before each player gets the setting to NTT when they join mid-session.
+    -   Fixed an issue where modified skaters with scaling options (e.g. skaters imported from Revamped) will cause a crash Online ([#7](https://github.com/TheAnastasis/AnaMod/issues/7)).
+        -   At some point, sliders will be added to Online. With how sliders work, essentially it modifies the "bones" of a skater; in the cases of the kid skater, their scaling option was lowered but their bone structures remained. However, Revamped's sliders introduced that unknown crash when a client or host received information on the modified skater (usually by bailing, I think). Either way, fixed!
+    -   Fixed an issue where, in certain game modes (at least Walls), joined players will crash if a game is completed early (e.g. all skaters eliminated) ([#7](https://github.com/TheAnastasis/AnaMod/issues/7)).
+    -   Fixed an issue where the skater's mapped tricks may revert when entering Online play ([#8](https://github.com/TheAnastasis/AnaMod/issues/8)).
+    -   Fixed an issue where the CAREER skater was allowed online instead of their CREATE skater.
+***
+
 # v1.2.0
 ### Note: v1.2.0 or higher is/will required if you want to speedrun this game on SRC/thps.run.
 -   Added

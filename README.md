@@ -1,5 +1,5 @@
 # AnaMod for Tony Hawk's Project 8
-#### v1.2.0
+#### v1.2.1
 
 AnaMod is a comprehensive mod for Tony Hawk's Project 8 (both XBox 360 AND PS3) that works to enhance the base game with new features for speedrunners, but also adds a bunch of stuff for beginners and veterans of the game. 
 
@@ -15,6 +15,7 @@ AnaMod is a comprehensive mod for Tony Hawk's Project 8 (both XBox 360 AND PS3) 
      -    Note: This requires an RPCS3 patch. It is NOT required to use AnaMod, but will be if you wanna go online to play with friends!
      -    Second Note: For PS3, this is 100% something that will take time to nail down since a few some things didn't get ported over to the PS3 version.
      -    Third Note: There is jank.
+     -    Fourth Note: If you want to host, open up port `UDP/5150`!
 -    **Crash Fixes**: Fixed some crashes and soft-locks found from speedrunning the game.
 -    **More CAS Options**: Change your griptape, deck graphic, and wheel color from the CAS menu! Want to play THP8 as Tony Hawk? All pros are available for you to switch to at any time.
 
@@ -68,3 +69,4 @@ Building assumes you are on Linux and have Go `1.27.3` installed, and requires `
 ## CREDITS
 -    **NodeQBC**
 -    **Project 8 Revamped**
+-    **fcanudo**
